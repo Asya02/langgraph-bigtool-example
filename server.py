@@ -153,4 +153,4 @@ def recommend_movies(genre: str) -> list[str]:
 
 
 if __name__ == "__main__":
-    mcp.run(transport="sse")
+    mcp.run(transport="stdio")

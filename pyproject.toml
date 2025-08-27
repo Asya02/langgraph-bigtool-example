@@ -11,6 +11,9 @@ dependencies = [
     "langchain-openai>=0.3.30",
     "langgraph>=0.6.5",
     "langgraph-bigtool>=0.0.3",
+    "langgraph-cli[inmem]>=0.4.0",
     "numpy>=2.3.2",
     "python-dotenv>=1.1.1",
+    "rich>=14.1.0",
+    "tavily-python>=0.7.11",
 ]
